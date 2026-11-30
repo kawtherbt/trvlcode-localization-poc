@@ -1,0 +1,11 @@
+{
+  "welcome": "Welcome to TRVLCode",
+  "login": "Log in",
+  "logout": "Log out",
+  "booking_confirmation": "Your booking has been confirmed",
+  "payment_failed": "Payment failed. Please try again.",
+  "profile_settings": "Profile settings",
+  "search_destinations": "Search destinations",
+  "cancel_booking": "Cancel booking",
+  "support_message": "Contact our support team"
+}
