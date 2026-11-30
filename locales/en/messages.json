@@ -7,5 +7,6 @@
   "profile_settings": "Profile settings",
   "search_destinations": "Search destinations",
   "cancel_booking": "Cancel booking",
-  "support_message": "Contact our support team"
+  "support_message": "Contact our support team",
+  "git_sync_test": "This message was updated outside Weblate"
 }
