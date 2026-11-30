@@ -1,1 +1,12 @@
-{}
+{
+  "welcome": "Te damos la bienvenida a TRVLCode",
+  "login": "Iniciar sesión",
+  "logout": "Cerrar sesión",
+  "booking_confirmation": "Se ha confirmado tu reserva",
+  "payment_failed": "El pago ha fallado. Inténtalo de nuevo.",
+  "profile_settings": "Ajustes del perfil",
+  "search_destinations": "Buscar destinos",
+  "cancel_booking": "Cancelar la reserva",
+  "support_message": "Ponte en contacto con nuestro equipo de asistencia",
+  "git_sync_test": "Este mensaje se ha actualizado fuera de Weblate"
+}

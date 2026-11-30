@@ -1,1 +1,12 @@
-{}
+{
+  "welcome": "Welkom bij TRVLCode",
+  "login": "Inloggen",
+  "logout": "Uitloggen",
+  "booking_confirmation": "Je boeking is bevestigd",
+  "payment_failed": "Betaling mislukt. Probeer het opnieuw.",
+  "profile_settings": "Profielinstellingen",
+  "search_destinations": "Bestemmingen zoeken",
+  "cancel_booking": "Boeking annuleren",
+  "support_message": "Neem contact op met ons supportteam",
+  "git_sync_test": "Dit bericht is buiten Weblate om bijgewerkt"
+}

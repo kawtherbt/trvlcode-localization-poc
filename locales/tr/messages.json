@@ -1,1 +1,12 @@
-{}
+{
+  "welcome": "TRVLCode'a hoş geldiniz",
+  "login": "Giriş yapın",
+  "logout": "Çıkış yap",
+  "booking_confirmation": "Rezervasyonunuz onaylandı",
+  "payment_failed": "Ödeme başarısız oldu. Lütfen tekrar deneyin.",
+  "profile_settings": "Profil ayarları",
+  "search_destinations": "Varış noktası arayın",
+  "cancel_booking": "Rezervasyonu iptal et",
+  "support_message": "Destek ekibimizle iletişime geçin",
+  "git_sync_test": "Bu mesaj Weblate dışında güncellendi"
+}

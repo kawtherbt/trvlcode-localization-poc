@@ -1,1 +1,12 @@
-{}
+{
+  "welcome": "مرحبًا بك في TRVLCode",
+  "login": "تسجيل الدخول",
+  "logout": "تسجيل الخروج",
+  "booking_confirmation": "تم تأكيد حجزك",
+  "payment_failed": "فشلت عملية الدفع. يُرجى المحاولة مرة أخرى.",
+  "profile_settings": "إعدادات الملف التعريفي",
+  "search_destinations": "البحث عن وجهات",
+  "cancel_booking": "إلغاء الحجز",
+  "support_message": "اتصل بفريق الدعم لدينا",
+  "git_sync_test": "تم تحديث هذه الرسالة خارج Weblate"
+}
